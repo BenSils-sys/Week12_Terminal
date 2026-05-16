@@ -1,0 +1,12 @@
+.navbar {
+    background-color: #0b111e !important; 
+    border-bottom: 2px solid #1e40af;   
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
